@@ -55,8 +55,6 @@ spring.datasource.username=tu_usuario
 spring.datasource.password=tu_password
 ```
 
-**No subir credenciales reales al repositorio.**
-
 ## 📚 Contexto académico
 
 Trabajo práctico final de la cátedra Programación 3 (UTN), cuyo objetivo es demostrar el desarrollo de una aplicación web completa: interfaz de usuario, lógica de negocio y diseño de base de datos, utilizando exclusivamente Vaadin Flow, Spring Boot y PostgreSQL.
